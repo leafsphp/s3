@@ -105,7 +105,6 @@ namespace {
 
         foreach (['bucket' => $filesystem, 'config' => $config, 'errorsArray' => [], 'client' => null] as $name => $value) {
             $prop = $ref->getProperty($name);
-            $prop->setAccessible(true);
             $prop->setValue(null, $value);
         }
     }
